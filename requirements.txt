@@ -1,0 +1,13 @@
+tensorflow
+streamlit
+opencv-python
+nbformat
+numpy
+pandas
+plotly
+pillow
+matplotlib
+seaborn
+scikit-learn
+kagglehub
+tqdm
